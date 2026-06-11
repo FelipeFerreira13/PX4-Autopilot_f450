@@ -83,6 +83,7 @@ if(gazebo_FOUND)
 		believer
 		boat
 		cloudship
+		f450_custom
 		glider
 		iris
 		iris_dual_gps
